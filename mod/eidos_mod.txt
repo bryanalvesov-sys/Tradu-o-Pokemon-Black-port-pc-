@@ -1,0 +1,5 @@
+# Written by kenon.
+name = Pokémon Versão Branca
+order = 0
+description = Pokémon White totalmente em português feita pela elite dos quatro: https://e4t.com.br/downloads/arquivo/20-pokemon-versao-branca/
+game = white
