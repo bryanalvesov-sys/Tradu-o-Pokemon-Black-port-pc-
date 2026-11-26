@@ -1,0 +1,1 @@
+# Tradu-o-Pokemon-Black-port-pc-
