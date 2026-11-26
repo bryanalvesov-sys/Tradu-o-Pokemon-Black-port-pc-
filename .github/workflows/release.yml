@@ -1,0 +1,9 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: Project-Holon/katalogos/.github/workflows/build-mod.yml@main
